@@ -10,6 +10,12 @@ Use this skill when you name a branch, write a commit message, or prepare a pull
 
 Read [conventional-commits/SKILL.md](conventional-commits/SKILL.md).
 
+## Use instructions across projects
+
+The root [AGENTS.md](AGENTS.md) applies to this repository. For Copilot sessions across projects on this machine, copy the instructions you want into `~/.copilot/copilot-instructions.md`.
+
+If that file already exists, add the instructions to it instead of overwriting it. Adapt repository-specific paths and rules before you use them in other projects.
+
 ## Install a skill
 
 If your agent reads skills from `~/.agents/skills`, copy the skill folder into that directory:
